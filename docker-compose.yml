@@ -1,0 +1,8 @@
+services:
+  debian:
+    build: .
+    container_name: debian
+    privileged: true
+    volumes:
+      - .:/app
+    network_mode: host
